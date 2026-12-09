@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"><channel>
+  <title>X 日报 · 每日关注信息源精选</title>
+  <link>https://fumolan.github.io/x-daily/</link>
+  <description>基于 X (Twitter) Following 时间线滚动采样的每日中文摘要：Agent 生产力方法、技术大佬观点、产品雷达、商业信号。</description>
+  <language>zh-CN</language>
+  <item>
+    <title>X 关注信息源 · 每日总结 2026-12-09（周三）</title>
+    <link>https://fumolan.github.io/x-daily/2026-12-09.html</link>
+    <guid isPermaLink="true">https://fumolan.github.io/x-daily/2026-12-09.html</guid>
+    <pubDate>Wed, 09 Dec 2026 13:30:00 GMT</pubDate>
+    <description>1. LangChain《Persistent Agents》白皮书 （hwchase17，19h 前）⭐ 今日头条 核心判断："persistent agents 是所有 Agent 正在变成的样子"——四大特征： 目标导向、永远在线、随时间变强、多人多端 。42 分钟长文讲透怎么构建（harness、runtime）和怎么运营（evals、governance）。 Grok Bot / Dots / Muse 被点名为早期范例。地址：langchain.com/blog/building persistent agents 2. 把 Grok Bot 搬回家：Orca 多设备互联方案 （铁…</description>
+  </item>
+  <item>
+    <title>X 关注信息源 · 每日总结 2026-12-08（周二）</title>
+    <link>https://fumolan.github.io/x-daily/2026-12-08.html</link>
+    <guid isPermaLink="true">https://fumolan.github.io/x-daily/2026-12-08.html</guid>
+    <pubDate>Tue, 08 Dec 2026 13:30:00 GMT</pubDate>
+    <description>1. 让 Agent 给单元测试算"贡献率"，清理低贡献测试 （yetone，Dec 7） 做法：让 Agent 统计每个单元测试"帮你拦住了多少次 bug 回归"→ 贡献率最低的测试直接清掉。可立刻在自己代码库上手，顺便解决 AI 生成测试膨胀问题。 来源：x.com/yetone（转发 ZEN"想清理全部 AI 写的单元测试"之问） 2. AI Coding 的 Session/Worktree 管理换工具：Orca → Mira （Chasen @chasen_liao，Dec 7） 痛点：项目一多、工作树一多，人脑看不过来。Mira 把满屏终端收进界面 + Git Worktree 管…</description>
+  </item>
+  <item>
+    <title>X 关注信息源 · 每日总结</title>
+    <link>https://fumolan.github.io/x-daily/2026-12-07.html</link>
+    <guid isPermaLink="true">https://fumolan.github.io/x-daily/2026-12-07.html</guid>
+    <pubDate>Mon, 07 Dec 2026 13:30:00 GMT</pubDate>
+    <description>日期 ：2026 12 07（周一） 生成时间 ：22:30 (UTC+8) 数据来源 ：x.com Following 时间线（覆盖你关注的 1,095 个账号） 采样说明 ：时间线虚拟窗口采样，共捕获 约 30 条 原创/转推（25 位作者），时间跨度过去 ~24 小时；非全量，遗漏率随信息流密度浮动 广告已过滤 ：PPVPN、APTVPN、Apple、Tripo、兔娘、Miller and Hill、Sang Nguyen 等 今日信息源整体以 中文时政社会话题 热度最高， AI 工具动态 信息价值最集中 发帖最活跃：@itsdawn_logs（黎明，3 条）、@430Yang、@Kon…</description>
+  </item>
+</channel></rss>

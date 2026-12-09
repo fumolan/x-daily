@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>X 关注信息源 · 每日总结 2026-12-08（周二）</title>
+<meta name="description" content="1. 让 Agent 给单元测试算"贡献率"，清理低贡献测试 （yetone，Dec 7） 做法：让 Agent 统计每个单元测试"帮你拦住了多少次 bug 回归"→ 贡献率最低的测试直接清掉。可立刻在自己代码库上手，顺便解决 AI 生成测试膨胀问题。 来源：x.com/yetone（转发 ZEN"想清理全部 AI 写…">
+<link rel="canonical" href="https://fumolan.github.io/x-daily/2026-12-08.html">
+<link rel="alternate" type="application/rss+xml" title="X 日报 · 每日关注信息源精选" href="https://fumolan.github.io/x-daily/rss.xml">
+<style>
+  :root { color-scheme: light dark;
+    --bg:#faf9f6; --fg:#1c1c1e; --muted:#6e6e73; --card:#fff; --line:#e5e2dc;
+    --accent:#0a84ff; --tag:#eef3f8; --tagfg:#3c5a78; }
+  @media (prefers-color-scheme: dark) { :root {
+    --bg:#101014; --fg:#e8e8ea; --muted:#98989f; --card:#1a1a20; --line:#2a2a31;
+    --accent:#4aa3ff; --tag:#20242c; --tagfg:#9db8d2; } }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg);
+    font:16px/1.75 -apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif; }
+  main { max-width:760px; margin:0 auto; padding:48px 20px 80px; }
+  a { color:var(--accent); text-decoration:none; } a:hover { text-decoration:underline; }
+  .brand { font-size:13px; letter-spacing:.12em; color:var(--muted); text-transform:uppercase; }
+  h1.site { font-size:clamp(26px,5vw,38px); margin:.2em 0 .1em; letter-spacing:.02em; }
+  .desc { color:var(--muted); margin:0 0 8px; }
+  article h1 { font-size:24px; margin:36px 0 8px; }
+  article h2 { font-size:19px; margin:40px 0 4px; padding-top:18px; border-top:1px solid var(--line); }
+  article h3 { font-size:17px; margin:24px 0 4px; }
+  article p, article li { margin:8px 0; }
+  article li { margin:12px 0; }
+  blockquote { margin:14px 0; padding:10px 16px; border-left:3px solid var(--line); color:var(--muted); background:var(--card); border-radius:0 10px 10px 0; font-size:14.5px; }
+  code { background:var(--tag); padding:.1em .4em; border-radius:6px; font-size:.9em; }
+  hr { border:0; border-top:1px solid var(--line); margin:28px 0; }
+  ol, ul { padding-left:1.4em; }
+  .chips { display:flex; flex-wrap:wrap; gap:8px; margin:14px 0 0; }
+  .chip { font-size:12.5px; color:var(--tagfg); background:var(--tag); border-radius:999px; padding:4px 12px; }
+  .chip a { color:inherit; }
+  .cards { display:grid; gap:14px; margin-top:28px; }
+  .card { display:block; background:var(--card); border:1px solid var(--line); border-radius:14px; padding:18px 20px; color:inherit; transition:transform .12s ease, border-color .12s ease; }
+  .card:hover { text-decoration:none; transform:translateY(-2px); border-color:var(--accent); }
+  .card .date { font-size:20px; font-weight:650; }
+  .card .wd { color:var(--muted); font-size:13px; margin-left:8px; }
+  .card p { color:var(--muted); font-size:13.5px; margin:8px 0 0; line-height:1.6; }
+  .meta { color:var(--muted); font-size:13px; }
+  footer { max-width:760px; margin:0 auto; padding:0 20px 60px; color:var(--muted); font-size:13px; }
+  .nav { display:flex; justify-content:space-between; gap:12px; margin-top:44px; font-size:14px; }
+</style>
+</head>
+<body>
+<main>
+  
+  <div class="brand">X DAILY DIGEST</div>
+  <h1 class="site">X 关注信息源 · 每日总结 2026-12-08（周二）</h1>
+  <p class="meta">2026-12-08 · 周二 · https://fumolan.github.io/x-daily/</p>
+  <div class="chips"><span class="chip"><a href="#sec-1">① Agent 生产力方法（今日最值得复用）</a></span><span class="chip"><a href="#sec-2">② 技术大佬观点</a></span><span class="chip"><a href="#sec-3">③ 产品雷达</a></span><span class="chip"><a href="#sec-4">④ 商业信号</a></span><span class="chip"><a href="#sec-5">⑤ 今日行动建议</a></span></div>
+  <article><h1>X 关注信息源 · 每日总结 2026-12-08（周二）</h1>
+<blockquote>采集窗口：21:30 前后 24h · Following 时间线滚动采样 + 重点账号主页抽查（jxnlco / dhh / yetone）<br>目标视角：① Agent 生产力方法 ② 技术大佬观点 ③ 有趣产品/新品 ④ 商业信号</blockquote>
+<hr>
+<h2 id="sec-1">① Agent 生产力方法（今日最值得复用）</h2>
+<ol><li><strong>让 Agent 给单元测试算"贡献率"，清理低贡献测试</strong>（yetone，Dec 7）<br>做法：让 Agent 统计每个单元测试"帮你拦住了多少次 bug 回归"→ 贡献率最低的测试直接清掉。可立刻在自己代码库上手，顺便解决 AI 生成测试膨胀问题。<br>来源：x.com/yetone（转发 ZEN"想清理全部 AI 写的单元测试"之问）</li><li><strong>AI Coding 的 Session/Worktree 管理换工具：Orca → Mira</strong>（Chasen @chasen_liao，Dec 7）<br>痛点：项目一多、工作树一多，人脑看不过来。Mira 把满屏终端收进界面 + Git Worktree 管理，Chasen 写了万字保姆级教程（文内附链接）。<br>行动：如果你多项目并行用 AI 编码，值得花 20 分钟读教程评估。</li><li><strong>把笔记库变成 Agent 的操作对象</strong>（老白 @laobaishare，1h）<br>Obsidian 创始人亲自做的官方 skill，让 AI 真正读懂整个 Obsidian 库；GitHub 50k+ 星（数字未核实）。<br>行动：Obsidian 用户可直接装 skill，让日常 Agent 工作流读你的知识库。</li><li><strong>物理世界 Agent 实验信号</strong>（jxnlco @jxnlco，Dec 7）<br>Jason Liu 已下单机械臂和 3D 打印机，准备测试 2026 新 LLM 的物理操作能力——Agent 从纯数字走向实体硬件的观察点。</li></ol>
+<h2 id="sec-2">② 技术大佬观点</h2>
+<ul><li><strong>DHH（置顶）</strong>："手写代码对大多数公司的多数程序员来说，在经济上已不再可行。但创造软件的未来从未如此光明。别黑化（black pill）这个美好时刻。"（Sep 24 置顶，今日仍高热）<br>一句解读：宣布"手写代码死刑"的同时禁止悲观——他的立场是转型拥抱而非抵抗。</li><li><strong>yetone（22h）</strong>："实现和打磨一个 ADE（AI 开发环境）是程序员自己的奶头乐。"<br>一句解读：他自己就在做 Alma，这是自嘲也是提醒：工具链打磨的边际快乐 ≠ 交付价值。</li><li><strong>yetone（Dec 7）</strong>：GPT-5.6/6.x 时代大家被迫写防御式代码（SHA-256 校验、疯狂加测试），就是为了今天能用新一代模型跑"妄想式提示词"：①让它快 100 倍 ②删掉一半代码但不破坏任何东西。"前人埋坑，后人可获得 3990x speedup。"<br>一句解读：强模型把"大扫除式重构"从禁忌变成日常指令，老代码库的负债有了新解法。</li><li><strong>OpenAI vs Anthropic 算力对比</strong>（白熊发疯君，孟岩-Mike Meng 转发，⚠️小道消息未核实）：称 Claude 今年多数模型训练总计算量 &lt;10²⁶ FLOPs，OpenAI 达 9.4×10²⁶，差一个数量级，OpenAI 成本过高"上市很悬"。<br>一句解读：数字无法核实，但"头部厂商烧钱效率差距"是真问题，影响后续 API 定价与格局。</li><li><strong>响马 转 AB Kuai.Dong</strong>：X 社区盯上 Cloudflare CEO Matthew Prince——凡发 AI 威胁论/量子威胁论，一小时内有 community notes 辟谣，然后卖自家安全服务。<br>一句解读：Community Notes 正在变成厂商 FUD 营销的实时对冲机制。</li></ul>
+<h2 id="sec-3">③ 产品雷达</h2>
+<ul><li><strong>Mira</strong>：AI 编码的 session/worktree 管理工具。谁做的：独立团队（Chasen 教程带动曝光）。为什么有趣：把"多项目多 Agent 并行"的混乱收敛成一个界面。商业模式猜测：开发者工具订阅。</li><li><strong>Obsidian 官方 Agent Skill</strong>：把整个笔记库交给 AI 操作。50k+ 星（未核实）。有趣点：知识库从"给人看"变成"给 Agent 用"，个人知识资产的 agent 化入口。商业模式：增强 Obsidian 生态粘性（Sync/Commercial 授权）。</li><li><strong>Alma</strong>（yetone）：远程桌面 + Agent 协作，甚至内置"等 Agent 焦躁时捏泡泡/扣巧克力豆"的小游戏。为什么有趣：把"等待 Agent"这个新痛点做成了产品细节。</li><li><strong>HappyWan / ATH（阿里云广告，⚠️营销信息）</strong>：新 AI 视频模型，宣称一次生成 45 秒 cinematic 片段、最多 70 个多模态参考引导镜头。信号：国内视频生成卷向"长时长+可控性"。</li><li><strong>Magpie</strong>（yetone）：AI 模型 router（此前已关注，持续迭代中）。</li></ul>
+<h2 id="sec-4">④ 商业信号</h2>
+<ul><li><strong>海关总署 11 月官方数据</strong>（车圈Tony 引）：出口 $4,297亿，同比 +30.2%，连涨 13 个月；当月顺差 $1,175 亿。汽车出口 118.6 万辆 +45%，金额 +52%，<strong>单车均价同比 +5%——量价齐升，不是降价换量</strong>。<br>启示：出海制造业（尤其汽车链）景气度仍在上行，"卷价格"叙事被官方数据部分证伪。</li><li><strong>快手大范围裁员</strong>（ilovelife，⚠️媒体爆料未核实）：11 月起主站/海外/安全/商业化全在名单，补偿 N+1~N+3，估全公司约两成。<br>启示：中厂降本仍在进行时，内容平台对 AI 替代的反应会先出现在运营岗。</li><li><strong>企业级 AI 知识库的价格锚</strong>（Stanley 引客户对话）：报价 30 万的"私有化+定制"知识库，客户反问"这不就是开源 RAG 接大模型吗？把定制需求发给我，我让程序员用开源的做"。<br>启示：RAG 项目的高毛利正在被客户的开源认知击穿；卖"集成+权限+运维"比卖"功能"更可持续。</li><li><strong>AI 在本地生活营销的渗透率极低</strong>（aix阿乐 长沙代运营内训观察）：当地头部代运营公司纯人工堆人头做素人种草，员工一周憋五六篇，顶多拿豆包改改。<br>启示：AI 内容工具在下沉实体商家市场的渗透几乎为零——"把 AI 工作流卖给代运营公司"是一个可见的效率差生意。</li><li><strong>散户动向</strong>（中年码农）：有大佬卖出 34.3 万纳指 ETF 切换美国 50 ETF；亦有基民亏 50% 仍每日定投。中国个人投资者美股敞口的调仓信号，个体样本仅作观察。</li></ul>
+<h2 id="sec-5">⑤ 今日行动建议</h2>
+<p><strong>挑一件事今天就试：给 Claude Code / 你的 Agent 装上"单元测试贡献率审计"提示词</strong>（来源：yetone）——</p>
+<blockquote>"统计本仓库每个测试文件在最近 bug 回归中被触发/拦截的次数，输出贡献率排行，标出最低的 20%。"</blockquote>
+<p>如果今天不写代码，就退而求其次：把 Obsidian skill 装上，让 Agent 读你的笔记库回答一个问题，验证"知识库 agent 化"的体感。</p>
+<hr>
+<p>*数据说明：推文数字（热度、星数、裁员比例、FLOPs）均为发布者自述，未独立核实；广告帖已剔除或标注。*</p></article>
+  <div class="nav">
+    <span><a href="2026-12-07.html">← 2026-12-07</a></span>
+    <span><a href="2026-12-09.html">2026-12-09 →</a></span>
+  </div>
+</main>
+<footer>
+  <a href="https://fumolan.github.io/x-daily/">← 归档首页</a> ·
+  <a href="https://fumolan.github.io/x-daily/rss.xml">RSS</a> ·
+  数据来源：x.com Following 时间线采样 · 由 DeepSeek Harness 研究流水线生成 · 2026-12-09 14:36 UTC
+</footer>
+</body>
+</html>

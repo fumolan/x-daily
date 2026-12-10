@@ -5,6 +5,13 @@
   <description>基于 X (Twitter) Following 时间线滚动采样的每日中文摘要：Agent 生产力方法、技术大佬观点、产品雷达、商业信号。</description>
   <language>zh-CN</language>
   <item>
+    <title>X 关注信息源 · 每日总结 2026-12-10（周四）</title>
+    <link>https://fumolan.github.io/x-daily/2026-12-10.html</link>
+    <guid isPermaLink="true">https://fumolan.github.io/x-daily/2026-12-10.html</guid>
+    <pubDate>Thu, 10 Dec 2026 13:30:00 GMT</pubDate>
+    <description>1. LangChain 发布 LangSmith Managed Agents：persistent agents 从白皮书变成产品 （hwchase17 / @LangChain，19h）⭐ 今日头条 昨天《Persistent Agents》白皮书刚定调"persistent agents 是所有 Agent 正在变成的样子"，今天产品就落地：托管运行时内置 schedules、memory、sandboxes、per user auth，支持 Cloud / BYOC / 自托管，新用户免费到 12/31。 Chase 同步在做两件事：征集"一键即用的 persistent agent…</description>
+  </item>
+  <item>
     <title>X 关注信息源 · 每日总结 2026-12-09（周三）</title>
     <link>https://fumolan.github.io/x-daily/2026-12-09.html</link>
     <guid isPermaLink="true">https://fumolan.github.io/x-daily/2026-12-09.html</guid>

@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>X 关注信息源 · 每日总结 2026-12-10（周四）</title>
+<meta name="description" content="1. LangChain 发布 LangSmith Managed Agents：persistent agents 从白皮书变成产品 （hwchase17 / @LangChain，19h）⭐ 今日头条 昨天《Persistent Agents》白皮书刚定调"persistent agents 是所有 Agent 正…">
+<link rel="canonical" href="https://fumolan.github.io/x-daily/2026-12-10.html">
+<link rel="alternate" type="application/rss+xml" title="X 日报 · 每日关注信息源精选" href="https://fumolan.github.io/x-daily/rss.xml">
+<style>
+  :root { color-scheme: light dark;
+    --bg:#faf9f6; --fg:#1c1c1e; --muted:#6e6e73; --card:#fff; --line:#e5e2dc;
+    --accent:#0a84ff; --tag:#eef3f8; --tagfg:#3c5a78; }
+  @media (prefers-color-scheme: dark) { :root {
+    --bg:#101014; --fg:#e8e8ea; --muted:#98989f; --card:#1a1a20; --line:#2a2a31;
+    --accent:#4aa3ff; --tag:#20242c; --tagfg:#9db8d2; } }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg);
+    font:16px/1.75 -apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif; }
+  main { max-width:760px; margin:0 auto; padding:48px 20px 80px; }
+  a { color:var(--accent); text-decoration:none; } a:hover { text-decoration:underline; }
+  .brand { font-size:13px; letter-spacing:.12em; color:var(--muted); text-transform:uppercase; }
+  h1.site { font-size:clamp(26px,5vw,38px); margin:.2em 0 .1em; letter-spacing:.02em; }
+  .desc { color:var(--muted); margin:0 0 8px; }
+  article h1 { font-size:24px; margin:36px 0 8px; }
+  article h2 { font-size:19px; margin:40px 0 4px; padding-top:18px; border-top:1px solid var(--line); }
+  article h3 { font-size:17px; margin:24px 0 4px; }
+  article p, article li { margin:8px 0; }
+  article li { margin:12px 0; }
+  blockquote { margin:14px 0; padding:10px 16px; border-left:3px solid var(--line); color:var(--muted); background:var(--card); border-radius:0 10px 10px 0; font-size:14.5px; }
+  code { background:var(--tag); padding:.1em .4em; border-radius:6px; font-size:.9em; }
+  hr { border:0; border-top:1px solid var(--line); margin:28px 0; }
+  ol, ul { padding-left:1.4em; }
+  .chips { display:flex; flex-wrap:wrap; gap:8px; margin:14px 0 0; }
+  .chip { font-size:12.5px; color:var(--tagfg); background:var(--tag); border-radius:999px; padding:4px 12px; }
+  .chip a { color:inherit; }
+  .cards { display:grid; gap:14px; margin-top:28px; }
+  .card { display:block; background:var(--card); border:1px solid var(--line); border-radius:14px; padding:18px 20px; color:inherit; transition:transform .12s ease, border-color .12s ease; }
+  .card:hover { text-decoration:none; transform:translateY(-2px); border-color:var(--accent); }
+  .card .date { font-size:20px; font-weight:650; }
+  .card .wd { color:var(--muted); font-size:13px; margin-left:8px; }
+  .card p { color:var(--muted); font-size:13.5px; margin:8px 0 0; line-height:1.6; }
+  .meta { color:var(--muted); font-size:13px; }
+  footer { max-width:760px; margin:0 auto; padding:0 20px 60px; color:var(--muted); font-size:13px; }
+  .nav { display:flex; justify-content:space-between; gap:12px; margin-top:44px; font-size:14px; }
+</style>
+</head>
+<body>
+<main>
+  
+  <div class="brand">X DAILY DIGEST</div>
+  <h1 class="site">X 关注信息源 · 每日总结 2026-12-10（周四）</h1>
+  <p class="meta">2026-12-10 · 周四 · https://fumolan.github.io/x-daily/</p>
+  <div class="chips"><span class="chip"><a href="#sec-1">① Agent 生产力方法（今日最值得复用）</a></span><span class="chip"><a href="#sec-2">② 技术大佬观点</a></span><span class="chip"><a href="#sec-3">③ 产品雷达</a></span><span class="chip"><a href="#sec-4">④ 商业信号</a></span><span class="chip"><a href="#sec-5">⑤ 今日行动建议</a></span></div>
+  <article><h1>X 关注信息源 · 每日总结 2026-12-10（周四）</h1>
+<blockquote>采集窗口：21:30 前后 24h · Following 时间线今日渲染异常，改用重点账号主页抽查（hwchase17 / swyx / yetone / GitHubDaily / OpenRouter / 劳伦斯 / 雪踏乌云），已对照昨日日报去重<br>目标视角：① Agent 生产力方法 ② 技术大佬观点 ③ 有趣产品/新品 ④ 商业信号</blockquote>
+<hr>
+<h2 id="sec-1">① Agent 生产力方法（今日最值得复用）</h2>
+<ol><li><strong>LangChain 发布 LangSmith Managed Agents：persistent agents 从白皮书变成产品</strong>（hwchase17 / @LangChain，19h）⭐ 今日头条<br>昨天《Persistent Agents》白皮书刚定调"persistent agents 是所有 Agent 正在变成的样子"，今天产品就落地：托管运行时内置 schedules、memory、sandboxes、per-user auth，支持 Cloud / BYOC / 自托管，新用户免费到 12/31。<br>Chase 同步在做两件事：征集"一键即用的 persistent agent"品类（已有 content design 和 company harness 两款原型），并在明天开 "how to build a knowledge factory" webinar——他的论点：知识工厂的本质，就是一个后台持续运行、自动整理知识的 agent。<br>启示：白皮书到产品只隔一天，"永远在线的 agent"竞争正式进入托管平台层；自己搭 harness 的性价比正在快速下降。</li><li><strong>Pi 接入 Google AI Ultra 订阅</strong>（劳伦斯，11h）<br>三步接入：pi update 升级 → /login → 选 Google AI Ultra Plan 账号登录。订阅制前沿模型直接进 agent 终端工具链。<br>启示：agent 工具的"订阅互操作"正在成为标配——你的 Google 订阅不再只能进网页聊天框。</li></ol>
+<h2 id="sec-2">② 技术大佬观点</h2>
+<ul><li><strong>swyx（23h）</strong>：转评 fofrAI 的 Nano Banana 3 视觉感知指南——"你以为你懂视觉感知，直到看到 vision banana 的例子： honestly 两个方向都说得通（智能本来就是开放题）"。地址：aistudio.google.com/learn/visual-p<br>一句解读：多模态理解的"标准答案"正在消失，评测基准的设计难度开始超过模型本身。</li><li><strong>codex 大面积不可用</strong>（yetone 转 RieN7 / Yifan Xu，7-10h）：多人同时报告"codex 已经完全不可用"。<br>一句解读：单一大厂 API 依赖是 agent 工作流的最大单点故障——路由层（Magpie / OpenRouter）的避险价值今天集中显现。</li><li><strong>yetone（10h）</strong>：转"Agent 专用 Mac mini，每次远程桌面连上去都是满屏通知"——像春节打开父母的安卓手机。<br>一句解读：无人值守 agent 机的通知治理，本身就是一门新运维课题。</li></ul>
+<h2 id="sec-3">③ 产品雷达</h2>
+<ul><li><strong>wasmdroid</strong>（GitHubDaily，8m）：浏览器标签页里跑起完整 Android 17（LineageOS 24）+ 真 Linux 内核——基于把内核编译成 WebAssembly 的 unkernel，网页模拟 4-8 核 arm64，画面走 WebGL2。为什么有趣：浏览器正在变成"万能运行时"。</li><li><strong>博杯</strong>（yetone，7h）：红木筊杯 App 正式上架 App Store 国区（备案同步通过），用 AirPods 空间音频传感器给真实筊杯做姿态数字孪生。启示：硬件传感器 × 传统文化 × 个人开发者的完整过审案例。</li><li><strong>OpenMono</strong>（GitHubDaily，6h）：OpenCode 团队（Anomaly）开源代码等宽字体，90 种样式、9 字重 × 5 宽度、55 组代码连字，SIL OFL 1.1 免费商用。</li><li><strong>marketingdashboard</strong>（GitHubDaily，3h）：自托管实时行情大屏，聚合 A 股 / 美股 / 金价 + 各家大模型消耗与降价榜，公开接口免密钥，单进程本地跑。</li></ul>
+<h2 id="sec-4">④ 商业信号</h2>
+<ul><li><strong>OpenRouter（9m）</strong>：12 月至今 71% 的模型消费流向"发布不到 3 个月"的新模型；6 个月以上的老模型只分到 11%；近 9 天上架 28 个新模型。<br>一句解读：模型层的保质期已按月计——技术选型和采购绑定要按快消品节奏做。</li><li><strong>Orca 宣布商业化</strong>（雪踏乌云，1h）：开源 ADE 编排工具转向商业路线，社区情绪复杂（"像看到白月光去青楼"）；同一时间线上有人晒退订 GrokBot、给 Orca 配云电脑，月省一千多。<br>启示：昨天还在教你"搬回家白嫖"，今天就商业化——agent 编排层的开源免费窗口期不长，依赖前先想好退出成本。</li><li><strong>Claude 账号环境治理成产业</strong>（雪踏乌云 / 泊舟，1-13h）：claudeasy.com 知识库开源（一键接入 AI 指导注册与稳定使用）；泊舟给出"住宅 IP 真假 4 关判定法"；结论是双 ISP AT&amp;T 原生 IP 最稳。<br>一句解读：围绕"稳定用上 Claude"的 IP / 环境 / 工具链灰度产业带已经成型，越是封号严的平台，衍生服务越肥。</li></ul>
+<h2 id="sec-5">⑤ 今日行动建议</h2>
+<ul><li>趁 12/31 前的免费额度试用 LangSmith Managed Agents，挑一个手动例行任务迁成 persistent agent 试点。</li><li>给自己的 agent 工作流加一层模型路由备份（Magpie / OpenRouter）——今天 codex 故障就是活教材。</li></ul></article>
+  <div class="nav">
+    <span><a href="2026-12-09.html">← 2026-12-09</a></span>
+    <span></span>
+  </div>
+</main>
+<footer>
+  <a href="https://fumolan.github.io/x-daily/">← 归档首页</a> ·
+  <a href="https://fumolan.github.io/x-daily/rss.xml">RSS</a> ·
+  数据来源：x.com Following 时间线采样 · 由 DeepSeek Harness 研究流水线生成 · 2026-12-10 13:41 UTC
+</footer>
+</body>
+</html>

@@ -5,6 +5,13 @@
   <description>基于 X (Twitter) Following 时间线滚动采样的每日中文摘要：Agent 生产力方法、技术大佬观点、产品雷达、商业信号。</description>
   <language>zh-CN</language>
   <item>
+    <title>X 关注信息源 · 每日总结 2026-12-11（周五）</title>
+    <link>https://fumolan.github.io/x-daily/2026-12-11.html</link>
+    <guid isPermaLink="true">https://fumolan.github.io/x-daily/2026-12-11.html</guid>
+    <pubDate>Fri, 11 Dec 2026 13:30:00 GMT</pubDate>
+    <description>1. LangChain 发布《2027 State of Agent Engineering》年度调查（1,100+ 样本） （hwchase17 / @LangChain，15 19h）⭐ 今日头条 三个反直觉数据：① 安全与合规首次超越 agent 质量 成为上线第一阻塞项（过去两年都是质量第一）；② 76% 的团队用现成 harness，只有 24% 自建 ——自研 harness 的时代基本结束；③ persistent agents 趋势下， 延迟关注度从 20% 暴跌到 5% （后台运行的 agent 不在乎响应速度）。LLM as judge 是最常用的评测手段。 Chase …</description>
+  </item>
+  <item>
     <title>X 关注信息源 · 每日总结 2026-12-10（周四）</title>
     <link>https://fumolan.github.io/x-daily/2026-12-10.html</link>
     <guid isPermaLink="true">https://fumolan.github.io/x-daily/2026-12-10.html</guid>

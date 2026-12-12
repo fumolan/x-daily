@@ -5,6 +5,13 @@
   <description>基于 X (Twitter) Following 时间线滚动采样的每日中文摘要：Agent 生产力方法、技术大佬观点、产品雷达、商业信号。</description>
   <language>zh-CN</language>
   <item>
+    <title>X 关注信息源 · 每日总结 2026-12-12（周六）</title>
+    <link>https://fumolan.github.io/x-daily/2026-12-12.html</link>
+    <guid isPermaLink="true">https://fumolan.github.io/x-daily/2026-12-12.html</guid>
+    <pubDate>Sat, 12 Dec 2026 13:30:00 GMT</pubDate>
+    <description>1. hire your mck：前麦肯锡顾问开源的 Claude Skill （GitHubDaily，3h）⭐ 今日头条 按真实咨询团队的工作方法生成麦肯锡风格汇报：先确认受众和核心结论 → 故事线定好再去查数据 → 中途 3 个选择题式确认节点；最终同时交付两份文件（含原生可编辑图表版）。 启示：好 Skill 的价值不在套模板，而在把"方法论流程化"——先问结论再找数据这个顺序，恰恰是大多数 AI 生成 PPT 翻车的原因。 2. LangChain Academy 免费评测课程上新 （hwchase17 转 Divya Santhanam，18 20h） 「Improving Age…</description>
+  </item>
+  <item>
     <title>X 关注信息源 · 每日总结 2026-12-11（周五）</title>
     <link>https://fumolan.github.io/x-daily/2026-12-11.html</link>
     <guid isPermaLink="true">https://fumolan.github.io/x-daily/2026-12-11.html</guid>

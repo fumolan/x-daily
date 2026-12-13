@@ -54,4 +54,5 @@ git add -A && git commit -m "daily: $(date +%F)" && git push origin main
 ## 4. 失败兜底
 
 - 采集失败（未登录/网络）：日报照常生成但标注"今日采样不完整"，或跳过当天并在下次补采。
-- push 失败：检查 `git remote -v`（应为 `git@github.com:fumolan/x-daily.git`，SSH 认证），重试一次；仍失败则把日报留在 digests/ 目录，次日一起推送。
+- push 失败：检查 `git remote -v`（push 走 `ssh://git@ssh.github.com:443/fumolan/x-daily.git`，SSH 认证）；若 22 端口被网络代理重置，443 通道通常可用，重试一次；仍失败则把日报留在 digests/ 目录，次日一起推送。
+  - 手动 443 推送：`GIT_SSH_COMMAND="ssh -p 443" git push git@ssh.github.com:fumolan/x-daily.git main`

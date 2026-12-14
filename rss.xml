@@ -5,6 +5,13 @@
   <description>基于 X (Twitter) Following 时间线滚动采样的每日中文摘要：Agent 生产力方法、技术大佬观点、产品雷达、商业信号。</description>
   <language>zh-CN</language>
   <item>
+    <title>X 关注信息源 · 每日总结 2026-12-14（周一）</title>
+    <link>https://fumolan.github.io/x-daily/2026-12-14.html</link>
+    <guid isPermaLink="true">https://fumolan.github.io/x-daily/2026-12-14.html</guid>
+    <pubDate>Mon, 14 Dec 2026 13:30:00 GMT</pubDate>
+    <description>1. Sculta：为 AI Agent 从零重写的 3D 建模引擎 （GitHubDaily，1m）⭐ 今日头条 这两天 GPT 6.3 Astra 用 Blender 建模刷屏，但真实体验是：装 Blender 近 1 GB、改个孔位还容易把边面编号搞错位。Sculta 砍掉整个界面，纯 Rust、约 1.7 MB，专为 agent 调用设计，开源当月已 24,000+ Star。 启示：范式正在从"教 AI 用人用的重工具"转向"为 agent 重写轻工具"——你的工具箱里每样重软件，都值得问一句"有没有 agent first 的替代"。 2. 健康 Agent 评测基建再加一层 （G…</description>
+  </item>
+  <item>
     <title>X 关注信息源 · 每日总结 2026-12-13（周日）</title>
     <link>https://fumolan.github.io/x-daily/2026-12-13.html</link>
     <guid isPermaLink="true">https://fumolan.github.io/x-daily/2026-12-13.html</guid>

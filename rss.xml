@@ -5,6 +5,13 @@
   <description>基于 X (Twitter) Following 时间线滚动采样的每日中文摘要：Agent 生产力方法、技术大佬观点、产品雷达、商业信号。</description>
   <language>zh-CN</language>
   <item>
+    <title>X 关注信息源 · 每日总结 2026-12-15（周二）· 补采</title>
+    <link>https://fumolan.github.io/x-daily/2026-12-15.html</link>
+    <guid isPermaLink="true">https://fumolan.github.io/x-daily/2026-12-15.html</guid>
+    <pubDate>Tue, 15 Dec 2026 13:30:00 GMT</pubDate>
+    <description>1. OpenRouter 实时语音（Realtime Audio）开启 alpha （1h）⭐ 今日头条 7 家实验室的 12 个实时模型 （OpenAI GPT Realtime 2.1 / GPT Live 1、Gemini 3.8 Live、Grok Voice、Azure Realtime 等）接入同一个 WebSocket 端点，低延迟语音对话一次接入全部可换。文档：openrouter.ai/docs/guides/overview/multimodal/realtime 启示：语音 agent 的供应商锁定被拆掉了一层——以前换一家语音模型要重写一套流式协议，现在改个参数。 2…</description>
+  </item>
+  <item>
     <title>X 关注信息源 · 每日总结 2026-12-14（周一）</title>
     <link>https://fumolan.github.io/x-daily/2026-12-14.html</link>
     <guid isPermaLink="true">https://fumolan.github.io/x-daily/2026-12-14.html</guid>

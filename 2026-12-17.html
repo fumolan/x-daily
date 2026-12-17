@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>X 关注信息源 · 每日总结 2026-12-17（周四）</title>
+<meta name="description" content="1. LangChain raven 1：给 agent 评测专建一个模型 （hwchase17，19h）⭐ 今日头条 LangChain 发布首个自研模型 raven 1，定位"trajectory model"——专门评估生产环境里 agent 的完整执行轨迹：以约 450 倍更低的成本达到 Opus 5.5 约 …">
+<link rel="canonical" href="https://fumolan.github.io/x-daily/2026-12-17.html">
+<link rel="alternate" type="application/rss+xml" title="X 日报 · 每日关注信息源精选" href="https://fumolan.github.io/x-daily/rss.xml">
+<style>
+  :root { color-scheme: light dark;
+    --bg:#faf9f6; --fg:#1c1c1e; --muted:#6e6e73; --card:#fff; --line:#e5e2dc;
+    --accent:#0a84ff; --tag:#eef3f8; --tagfg:#3c5a78; }
+  @media (prefers-color-scheme: dark) { :root {
+    --bg:#101014; --fg:#e8e8ea; --muted:#98989f; --card:#1a1a20; --line:#2a2a31;
+    --accent:#4aa3ff; --tag:#20242c; --tagfg:#9db8d2; } }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg);
+    font:16px/1.75 -apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif; }
+  main { max-width:760px; margin:0 auto; padding:48px 20px 80px; }
+  a { color:var(--accent); text-decoration:none; } a:hover { text-decoration:underline; }
+  .brand { font-size:13px; letter-spacing:.12em; color:var(--muted); text-transform:uppercase; }
+  h1.site { font-size:clamp(26px,5vw,38px); margin:.2em 0 .1em; letter-spacing:.02em; }
+  .desc { color:var(--muted); margin:0 0 8px; }
+  article h1 { font-size:24px; margin:36px 0 8px; }
+  article h2 { font-size:19px; margin:40px 0 4px; padding-top:18px; border-top:1px solid var(--line); }
+  article h3 { font-size:17px; margin:24px 0 4px; }
+  article p, article li { margin:8px 0; }
+  article li { margin:12px 0; }
+  blockquote { margin:14px 0; padding:10px 16px; border-left:3px solid var(--line); color:var(--muted); background:var(--card); border-radius:0 10px 10px 0; font-size:14.5px; }
+  code { background:var(--tag); padding:.1em .4em; border-radius:6px; font-size:.9em; }
+  hr { border:0; border-top:1px solid var(--line); margin:28px 0; }
+  ol, ul { padding-left:1.4em; }
+  .chips { display:flex; flex-wrap:wrap; gap:8px; margin:14px 0 0; }
+  .chip { font-size:12.5px; color:var(--tagfg); background:var(--tag); border-radius:999px; padding:4px 12px; }
+  .chip a { color:inherit; }
+  .cards { display:grid; gap:14px; margin-top:28px; }
+  .card { display:block; background:var(--card); border:1px solid var(--line); border-radius:14px; padding:18px 20px; color:inherit; transition:transform .12s ease, border-color .12s ease; }
+  .card:hover { text-decoration:none; transform:translateY(-2px); border-color:var(--accent); }
+  .card .date { font-size:20px; font-weight:650; }
+  .card .wd { color:var(--muted); font-size:13px; margin-left:8px; }
+  .card p { color:var(--muted); font-size:13.5px; margin:8px 0 0; line-height:1.6; }
+  .meta { color:var(--muted); font-size:13px; }
+  footer { max-width:760px; margin:0 auto; padding:0 20px 60px; color:var(--muted); font-size:13px; }
+  .nav { display:flex; justify-content:space-between; gap:12px; margin-top:44px; font-size:14px; }
+</style>
+</head>
+<body>
+<main>
+  
+  <div class="brand">X DAILY DIGEST</div>
+  <h1 class="site">X 关注信息源 · 每日总结 2026-12-17（周四）</h1>
+  <p class="meta">2026-12-17 · 周四 · https://fumolan.github.io/x-daily/</p>
+  <div class="chips"><span class="chip"><a href="#sec-1">① Agent 生产力方法（今日最值得复用）</a></span><span class="chip"><a href="#sec-2">② 技术大佬观点</a></span><span class="chip"><a href="#sec-3">③ 产品雷达</a></span><span class="chip"><a href="#sec-4">④ 商业信号</a></span><span class="chip"><a href="#sec-5">⑤ 今日行动建议</a></span></div>
+  <article><h1>X 关注信息源 · 每日总结 2026-12-17（周四）</h1>
+<blockquote>采集窗口：12-16 21:30 起 ~24h · Following 时间线渲染异常 + 核心账号主页抽查（swyx 近 24h 无原创，本篇实际覆盖 hwchase17 / yetone / jxnlco / 时间线）；<strong>今日采样不完整</strong>，宁缺毋滥<br>去重：对照 12-15 期（OpenRouter Realtime、Orca 组合切换、PixelPerch 等均不重复收录）</blockquote>
+<hr>
+<h2 id="sec-1">① Agent 生产力方法（今日最值得复用）</h2>
+<ol><li><strong>LangChain raven-1：给 agent 评测专建一个模型</strong>（hwchase17，19h）⭐ 今日头条<br>LangChain 发布首个自研模型 raven-1，定位"trajectory model"——专门评估生产环境里 agent 的完整执行轨迹：以约 450 倍更低的成本达到 Opus 5.5 约 90% 的评测准确率，便宜到可以每次运行都评测，并能把结论定位到具体的消息和工具调用上。链接：x.com/hwchase17/status/2133260418638622734<br>启示：agent 可观测性的最后一公里不是更大的裁判模型，而是更便宜的专用裁判——"每次运行都评测"一旦可行，调试从事后抽查变成全程留痕。</li></ol>
+<h2 id="sec-2">② 技术大佬观点</h2>
+<ul><li><strong>Harrison Chase（15h）：persistent agents 要来了</strong>——转发 OpenAI 报告"2027 将是 agentic enterprises 之年、企业将跑在 persistent agents 上"，并附上 LangChain 的持久化 agent 白皮书（langchain.com/blog/building-persistent-agents）。<br>一句解读：长记忆、长生命周期的 agent 正从论文概念变成企业采购关键词——基础设施厂商已经开始抢"持久化"这个叙事位。</li><li><strong>jason / Jason Liu（12h）：agent 的目标不是自动化创造力</strong>——"相机没有消灭创造力"，引用 Thariq：agent 的目标应是开启全新的创作过程（游戏、音乐、2D、动画……）而不是产出 slop。<br>一句解读：和 yetone 的吐槽正好互为镜像——模型能生成内容不等于生成"作品"，创作工具的评价标准该换成"是否催生了新流程"。</li><li><strong>yetone（12-16）：GPT-6.3 写的游戏 UI 千篇一律</strong>——"GPT 6.3 写的游戏 UI 配色样式都一模一样，而且都是我最不喜欢的 web-y 类型"，配合他连发数条"GTA-like 还是 slop"的实测吐槽。<br>一句解读：生成能力的均匀化正在带来审美的趋同，"有个人风格"会成为下一轮 vibe coding 产品的差异化卖点。</li></ul>
+<h2 id="sec-3">③ 产品雷达</h2>
+<ul><li><strong>Cloudflare 免费套餐盘点</strong>（Solhawk，2h）：Workers 每天 10 万请求、Pages 无限带宽、R2 10GB 零出站费、D1 5GB、KV 1GB、Turnstile 验证码不限量、Email Routing 免费域名邮箱转发。<br>一句解读：个人 side project 的全栈成本已经被 Cloudflare 压到零——选型时先问"能不能全塞进 CF 免费档"再谈别的。</li></ul>
+<h2 id="sec-4">④ 商业信号</h2>
+<ul><li><strong>OpenAI 报告定调"2027 agentic enterprises"</strong>（经 hwchase17 转述，15h）：企业级 agent 从"试点"进入"基建"叙事，persistent agents 被点名为承载形态。<br>一句解读：大厂报告 + 基础设施厂商跟进白皮书，说明企业 agent 市场开始进入标准抢夺阶段，谁定义"持久化"谁定义采购标准。</li></ul>
+<h2 id="sec-5">⑤ 今日行动建议</h2>
+<ul><li>把手头 agent 的评测从"人工抽看 trace"换成 raven-1 式的每次运行自动评测，先在低风险任务上验证准确率再铺开。</li><li>读一遍 LangChain 的 persistent agents 白皮书：如果 2027 的企业采购按这个关键词搜索，现在进场做集成还来得及。</li></ul></article>
+  <div class="nav">
+    <span><a href="2026-12-15.html">← 2026-12-15</a></span>
+    <span></span>
+  </div>
+</main>
+<footer>
+  <a href="https://fumolan.github.io/x-daily/">← 归档首页</a> ·
+  <a href="https://fumolan.github.io/x-daily/rss.xml">RSS</a> ·
+  数据来源：x.com Following 时间线采样 · 由 DeepSeek Harness 研究流水线生成 · 2026-12-17 13:45 UTC
+</footer>
+</body>
+</html>

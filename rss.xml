@@ -5,6 +5,13 @@
   <description>基于 X (Twitter) Following 时间线滚动采样的每日中文摘要：Agent 生产力方法、技术大佬观点、产品雷达、商业信号。</description>
   <language>zh-CN</language>
   <item>
+    <title>X 关注信息源 · 每日总结 2026-12-17（周四）</title>
+    <link>https://fumolan.github.io/x-daily/2026-12-17.html</link>
+    <guid isPermaLink="true">https://fumolan.github.io/x-daily/2026-12-17.html</guid>
+    <pubDate>Thu, 17 Dec 2026 13:30:00 GMT</pubDate>
+    <description>1. LangChain raven 1：给 agent 评测专建一个模型 （hwchase17，19h）⭐ 今日头条 LangChain 发布首个自研模型 raven 1，定位"trajectory model"——专门评估生产环境里 agent 的完整执行轨迹：以约 450 倍更低的成本达到 Opus 5.5 约 90% 的评测准确率，便宜到可以每次运行都评测，并能把结论定位到具体的消息和工具调用上。链接：x.com/hwchase17/status/2133260418638622734 启示：agent 可观测性的最后一公里不是更大的裁判模型，而是更便宜的专用裁判——"每次运行都评测"…</description>
+  </item>
+  <item>
     <title>X 关注信息源 · 每日总结 2026-12-15（周二）· 补采</title>
     <link>https://fumolan.github.io/x-daily/2026-12-15.html</link>
     <guid isPermaLink="true">https://fumolan.github.io/x-daily/2026-12-15.html</guid>

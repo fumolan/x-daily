@@ -5,6 +5,13 @@
   <description>基于 X (Twitter) Following 时间线滚动采样的每日中文摘要：Agent 生产力方法、技术大佬观点、产品雷达、商业信号。</description>
   <language>zh-CN</language>
   <item>
+    <title>X 关注信息源 · 每日总结 2026-12-19（周五）· 补采</title>
+    <link>https://fumolan.github.io/x-daily/2026-12-19.html</link>
+    <guid isPermaLink="true">https://fumolan.github.io/x-daily/2026-12-19.html</guid>
+    <pubDate>Sat, 19 Dec 2026 13:30:00 GMT</pubDate>
+    <description>1. yetone：Cumora 里每个 Agent 都有自己的邮箱 （29m）⭐ 今日头条 Cumora 新版 release，其中最有趣的细节：每个 Agent 自带独立邮箱，人可以发邮件跟 Agent 沟通，Agent 也能用自己的邮箱去注册各类 SaaS 服务为自己所用（来源：x.com/yetone）。 启示：给 Agent 一个"社会身份"（邮箱 = 可收件、可注册、可被联系）比给 API 更接近自治——沟通界面从对话框扩展到异步信道，agent 间协作多了一种通用协议。 swyx（21h）：重申 Atlassian 是最强 SaaS ——从 2015 年 IPO 时写的多头的最大…</description>
+  </item>
+  <item>
     <title>X 关注信息源 · 每日总结 2026-12-17（周四）</title>
     <link>https://fumolan.github.io/x-daily/2026-12-17.html</link>
     <guid isPermaLink="true">https://fumolan.github.io/x-daily/2026-12-17.html</guid>
